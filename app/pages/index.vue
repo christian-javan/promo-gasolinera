@@ -2,12 +2,12 @@
 <template>
   <main class="hero-content">
 
-    <div class="ribbon" style="margin-bottom: 25px;">
-      CLIENTE SUSCRITO
+    <div class="ribbon" style="margin-bottom: 0;">
+      GASOLINA TOP TIER
     </div>  
 
     <div>
-      <img src="/chevron-logo.png" class="outlined-png" alt="Chevron Logo" style="width: 160px; height: auto;">
+      <img src="/logo-arco.png" class="outlined-png" alt="Chevron Logo" style="width: 160px; height: auto; margin: 20px;" >
     </div>
 
     <div class="main-title">
@@ -20,11 +20,11 @@
         EXCLUSIVO
       </div>
 
-      <div class="value glowing">
+      <div class="value glowing" style="">
         +{{ formattedValue }}
       </div>
 
-      <div class="unit">
+      <div class="unit" style="margin-top: 16px;">
         mL ADICIONALES
       </div>
 
@@ -205,6 +205,7 @@ onUnmounted(() => {
 
     pointer-events:none;
 }
+
 .freeze-btn {
   margin-top: 2rem;
   padding: 1.2rem 3rem;

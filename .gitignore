@@ -1,0 +1,51 @@
+# Nuxt 4 - outputs de desarrollo y build
+.output
+.nuxt
+.nitro
+.data
+.cache
+dist
+
+# Dependencias de Node
+node_modules
+*.lock  # puedes quitar esta línea si prefieres commitear pnpm-lock.yaml / yarn.lock / package-lock.json
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de entorno (secretos)
+.env
+.env.local
+.env.*.local
+!.env.example        # ← permite commitear el .env.example
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Temporal / pruebas
+tmp/
+temp/
+coverage/
+playwright-report/
+test-results/
+
+# Opcionales según tu stack (descomenta si usas)
+# .vercel
+# .netlify
+# wrangler.toml
+# wrangler/
+# .turbo
